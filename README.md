@@ -1,10 +1,8 @@
-**CRUD — MARVEL (PHP Native + MySQL)**
+**MARVEL COLLECTIBLES CATALOG - Renaya Putri Alika - 002**
 
-# 🦸‍♂️ MARVEL CRUD — PHP Native + MySQL
+# 🦸‍♂️ MARVEL COLLECTIBLES CATALOG
 
-Proyek ini adalah aplikasi **CRUD (Create, Read, Update, Delete)** sederhana dengan **tema Marvel**, dibuat menggunakan **PHP Native**, **MySQL**, dan **HTML/CSS** tanpa framework.  
-Cocok untuk latihan dasar CRUD, koneksi database, dan styling web dengan tema superhero Marvel.
-
+Proyek ini adalah aplikasi **CRUD (Create, Read, Update, Delete)** sederhana dengan **tema Marvel**, dibuat menggunakan **PHP Native**, **MySQL**, dan **HTML/CSS** 
 ---
 
 ## 🚀 Fitur Utama
@@ -169,8 +167,6 @@ Tampilan daftar karakter Marvel:
 
 ## 💡 Penjelasan
 
-- Format sudah **Markdown GitHub-friendly**.
-- Kamu bisa ubah nama developer, tahun, atau tambahkan badge GitHub (misal: “Built with PHP”).
 - Sudah mencakup:
   - Cara instalasi
   - Struktur file
